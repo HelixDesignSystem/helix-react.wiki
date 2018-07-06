@@ -4,8 +4,9 @@
 - Deploy to NPM (consume via `import` or `require()`)
 
 ## Support
-- IE11, Edge, Firefox, Chrome, Safari
-- React 15+
+- **Browsers:** IE11, Edge, Firefox, Chrome, Safari
+- **Environments:** ES6 (will require bundling in consuming app)
+- **React:** v15+
 
 ## Standards
 
@@ -32,8 +33,3 @@ export class HXMenu extends React.Component { ... }
 import { HxCheckbox as Checkbox } from 'helix-react';
 import { HXMenu as Menu } from 'helix-react';
 ```
-
-## Thoughts/Suggestions
-TBD
-
-## Questions
