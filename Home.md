@@ -7,6 +7,31 @@
 - IE11, Edge, Firefox, Chrome, Safari
 - React 15+
 
+## Standards
+
+### No Prefix
+Given that the majority of public React component libraries do not prefix their exported components, and the lack of any solid pros/cons of prefixed vs unprefixed (aside from the number of characters to type), it's best to go with the implied industry standard of unprefixed components.
+
+👍 _Do_
+```javascript
+export class Checkbox extends React.Component { ... }
+export class Menu extends React.Component { ... }
+```
+
+```javascript
+import { Checkbox, Menu } from 'helix-react';
+```
+
+👎 _Don't_
+```javascript
+export class HxCheckbox extends React.Component { ... }
+export class HXMenu extends React.Component { ... }
+```
+
+```javascript
+import { HxCheckbox as Checkbox } from 'helix-react';
+import { HXMenu as Menu } from 'helix-react';
+```
 
 ## Thoughts/Suggestions
 TBD
