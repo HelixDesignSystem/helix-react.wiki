@@ -1,6 +1,6 @@
 
 ## Tech Stack
-- TypeScript (to distribute centralized type definitions)
+- ~TypeScript (to distribute centralized type definitions)~
 - Deploy to NPM (consume via `import` or `require()`)
 
 ## Support
