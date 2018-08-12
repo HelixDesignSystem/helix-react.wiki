@@ -10,7 +10,7 @@
 
 ## Standards
 
-### Component Names Should not Have a Prefix
+### Component Names Should be Without Prefix
 Given that the majority of public React component libraries do not prefix their exported components, and the lack of any solid pros/cons of prefixed vs unprefixed (aside from the number of characters to type), it's best to go with the implied industry standard of unprefixed components.
 
 👍 _Do_
