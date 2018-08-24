@@ -1,7 +1,7 @@
 
 ## Tech Stack
 - ~TypeScript (to distribute centralized type definitions)~
-- Deploy to NPM (consume via `import` or `require()`)
+- Deploy to NPM (consumable via `import`)
 
 ## Support
 - **Browsers:** IE11, Edge, Firefox, Chrome, Safari
