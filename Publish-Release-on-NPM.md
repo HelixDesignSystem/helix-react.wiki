@@ -78,7 +78,7 @@ $ git checkout -t -b release-{VERSION}
 
 ## 2. ❗IMPORTANT❗- Build Distro
 
-Since we are currently in `alpha`, we do not have an automated build pipeline.  So, the following manual step **MUST** completed before publishing the release on NPM.
+Since we are currently in `alpha`, we do not have an automated build pipeline.  So, the following manual step **MUST** be completed before publishing the release onto NPM.
 
 ```bash
 $ yarn build
