@@ -1,10 +1,8 @@
-# Project Status
-**BLOCKED**
+# Project Status - `Alpha` Released
 
-HelixReact is waiting on pipeline updates to `helix-ui` so that it can import JS via webpack.
+* See latest release - https://github.com/HelixDesignSystem/helix-react/releases
 
-
-## Tech Stack
+## Tech Stack (Update---TBD?)
 - ~TypeScript (to distribute centralized type definitions)~
 - Deploy to NPM (consumable via `import`)
 
