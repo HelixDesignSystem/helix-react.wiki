@@ -92,7 +92,7 @@ Run `npm help version` for more information.
 
 
 ```bash
-npm version (major | minor | patch | premajor | preminor | prepatch | prerelease)
+$ npm version (major | minor | patch | premajor | preminor | prepatch | prerelease)
 ```
 
 ### Version Example
@@ -118,7 +118,7 @@ npm version major      # 1.0.0
 To publish new assets to NPM, just run:
 
 ```bash
-npm publish
+$ npm publish
 ```
 
 ### Verify via Browser
@@ -128,7 +128,7 @@ Check the version displayed for the [helix-react package](https://www.npmjs.com/
 Check the output of:
 
 ```bash
-npm view @helix-design-system/helix-react version versions
+$ npm view @helix-design-system/helix-react version versions
 ```
 
 ## 5. Update Master
