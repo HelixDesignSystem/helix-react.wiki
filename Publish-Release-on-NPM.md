@@ -1,11 +1,11 @@
 * [Preparation](#preparation)
 * [Releasing to NPM](#releasing-to-npm)
   * [Prerequisites](#prerequisites)
-  * [Create Release Branch](#create-release-branch)
-  * [❗IMPORTANT❗- Build Distro](#build-distro)
-  * [Bump Version](#bump-version)
-  * [Publish Assets](#publish-assets)
-  * [Update Master](#update-master)
+  * [Create Release Branch](#1-create-release-branch)
+  * [❗IMPORTANT❗- Build Distro](#2-important--build-distro)
+  * [Bump Version](#3-bump-version)
+  * [Publish Assets](#4-publish-assets)
+  * [Update Master](#5-update-master)
 
 -----
 # Preparation
