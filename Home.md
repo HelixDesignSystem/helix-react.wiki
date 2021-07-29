@@ -1,12 +1,8 @@
-# Project Status - `Alpha` Released
+# `Helix-React`
 
-* See latest release - https://github.com/HelixDesignSystem/helix-react/releases
+## Please see repo README -> https://github.com/HelixDesignSystem/helix-react/blob/master/README.md
 
-## Tech Stack (Update---TBD?)
-- ~TypeScript (to distribute centralized type definitions)~
-- Deploy to NPM (consumable via `import`)
-
-## Support
-- **Browsers:** IE11, Edge, Firefox, Chrome, Safari
-- **Environments:** ES6 (will require bundling in consuming app)
+## Supports
+- **Browsers:** Chrome, FireFox, Safari, Edge Chrome, IE11
+- **Environments:** ES6
 - **React:** v16+
